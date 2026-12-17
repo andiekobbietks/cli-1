@@ -16,8 +16,13 @@ This fork tracks `cli/cli` (upstream) with a small local patch set.
 
 - Pin GitHub Actions by full commit SHA (not floating tags).
 - Keep workflow permissions minimal (`contents: read` unless sync needs write).
-- Run dependency review on PRs and `govulncheck` on Go code.
+- Run dependency review on PRs and `govulncheck` on Go code (existing upstream workflows + fork guard).
+- Run gitleaks, actionlint and zizmor via `.github/workflows/fork-security-scan.yml`.
 - Do not import unrelated third-party code into this Go module to "add security". Review first.
+
+## Branch protection evidence (measured)
+
+- 2026-12-17: `gh api repos/andiekobbietks/cli-1/branches/trunk/protection` returned HTTP 404 "Branch not protected". No branch protection rule was active at the time of that check.
 
 ## Security review references (forked)
 
