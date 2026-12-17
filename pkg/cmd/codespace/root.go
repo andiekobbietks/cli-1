@@ -42,6 +42,7 @@ func NewCmdCodespace(f *cmdutil.Factory) *cobra.Command {
 	root.AddCommand(newPortsCmd(app))
 	root.AddCommand(newSSHCmd(app))
 	root.AddCommand(newCpCmd(app))
+	root.AddCommand(newStartCmd(app))
 	root.AddCommand(newStopCmd(app))
 	root.AddCommand(newSelectCmd(app))
 	root.AddCommand(newRebuildCmd(app))
